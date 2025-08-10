@@ -16,13 +16,18 @@ The game is played between **two teams**:
 ### Unlocking
 - The control point unlocks **30 seconds** after the game starts.
 - When unlocked, it begins in a **neutral (uncontested)** state.
+
+![unlockpoint](https://github.com/user-attachments/assets/1a40407a-fb88-4b4a-9d5f-8bc55a318493)
+
 - To capture it:
   - Your team must be **alone** on the point for **5 seconds**.
   - This begins the **flip** process toward your team’s control.
 
+<img src="https://github.com/user-attachments/assets/5baeb784-803b-4d2c-a043-0ce6f990957c" width="500" alt="Overtime" />
+
 ### Flipping Mechanics
 - If **only one team** is on the point:
-  - Progress moves toward their control.
+  - Flipping progress moves toward their control.
 - If the **opposite team enters**:
   - Flip progress **pauses** until only one team remains.
 - **Progress is stored separately** for each team:
@@ -32,16 +37,22 @@ The game is played between **two teams**:
 - You **gain resources** only while your team **fully controls** the point.  
 - Control is only switched once the flip process completes.
 
+<img src="https://github.com/user-attachments/assets/4d183371-66ea-4e33-80d9-12805f2c6a1a" width="500" alt="Overtime" />
+
 ### Resource Gain
 - Full control = Steady resource increase.
 - **180 seconds of full control** = **100% resources** (game won).
 
 ### Overtime
-- Triggered if the non-controlling team is on the point during the **final 5%** of capture progress.
+- Triggered if the non-controlling team is on the point during the **final 5 seconds** of capture progress.
 - Overtime lasts **5 seconds** but **pauses** if the non-controlling team is still on the point.
 - This gives teams a last chance to contest before losing.
 
+<img src="https://github.com/user-attachments/assets/7cfc1a4f-f4d3-4577-a5bb-c6a9303e2f49" width="500" alt="Overtime" />
+
 ---
+
+
 
 ## Capture the Flag 🚩
 
@@ -54,16 +65,22 @@ This works even during **overtime**—meaning a team can win in overtime by capt
   - Flags are locked for 30 seconds.
   - Afterward, each flag spawns randomly in one of its zones.
 - After a capture:
-  - The flag respawns in a **different random zone** for that team.
+  -The flag respawns in a **different random zone** for that team.
+
+<img width="567" height="562" alt="map" src="https://github.com/user-attachments/assets/0e94ab80-d561-4d43-9c04-fced9fe656b1" />
 
 ### Picking Up the Flag
 - Stand alone on the **enemy flag** for **5 seconds** to pick it up.
 - If an enemy is also there, the flag is **contested** and cannot be picked up.
 
+<img src="https://github.com/user-attachments/assets/c2af370f-7838-49be-8bef-9f3cf31cfdd3" width="500" alt="Overtime" />
+
 ### Returning Your Flag
 - Stand alone on your **friendly flag** (if it’s outside its zone) for **5 seconds** to return it.
 - Contested rules are the same—an enemy nearby blocks the return.
 - Returned flags go **back to the same zone** they were stolen from.
+
+<img src="https://github.com/user-attachments/assets/20910999-9762-4c79-81f4-94f92cd41eee" width="500" alt="Overtime" />
 
 ### Capturing the Flag
 - Bring the enemy flag to your **capture zone**—but only if your own flag is present there.
@@ -71,6 +88,9 @@ This works even during **overtime**—meaning a team can win in overtime by capt
 - Upon capture:
   - +10% resources awarded instantly.
   - The captured flag respawns at a **random friendly zone**.
+
+<img src="https://github.com/user-attachments/assets/37a08f6b-63ea-4ed3-bdff-465bc2c3d513" width="500" alt="Overtime" />
+
 
 ### Dropping the Flag
 - If the carrier is knocked out, the flag **drops on the ground**.
@@ -83,11 +103,17 @@ This works even during **overtime**—meaning a team can win in overtime by capt
 - If you hit an enemy with an **armed** ball, they are **knocked out** instantly.
 - **Respawn time:** 10 seconds at your team’s base.
 
+<img src="https://github.com/user-attachments/assets/2ee6a3b3-83c9-4922-bfd4-db76c05f97f7" width="500" alt="Overtime" />
+
 ### What is an “Armed” Ball?
 - A ball is armed until it touches the **environment** (ground, tree, rock, etc.).
 - Armed balls can hit **multiple players** in one throw if they bounce between them.
 
+<img src="https://github.com/user-attachments/assets/eaa64613-c953-4c6c-a20f-e35f74c0f5c1" width="500" alt="Overtime" />
+
 ---
+
+
 
 ## Quick Facts 📜
 
