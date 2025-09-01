@@ -11,4 +11,4 @@ There are two packages made by KERA. AI Game - Examples AI, and AI Game Core. If
 This package contains the core gameplay and the rules of the game. In case a bug is reported this is the package you will need to update to apply the patch.
 
 # AI Game Examples
-This package contains AI examples that can be used to test your own  AI. There are currently 3 examples that you can play against. See the section Example AI for more info about each example AI.
+This package contains AI examples that can be used to test your own  AI. There are currently 3 examples that you can play against. See the section [Example AI](https://github.com/DaniaGames/com.dania.aigame.core/wiki/Example-AI) for more info about each Example AI.
