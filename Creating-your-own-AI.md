@@ -1,1 +1,1 @@
-wadawdawdawd
+Modifyable stats
