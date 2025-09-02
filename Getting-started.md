@@ -4,7 +4,8 @@ Head over to [moodle](https://eadania.mrooms.net/course/view.php?id=6956#section
 
 # The project
 When you open the downloaded project you should see something, that looks like this.
-<img width="2539" height="1369" alt="image" src="https://github.com/user-attachments/assets/6dae72d0-5a44-4ac7-8c27-1d9f7f9123a1" />
+
+<img width="1024" alt="image" src="https://github.com/user-attachments/assets/6dae72d0-5a44-4ac7-8c27-1d9f7f9123a1" />
 
 
 # Updating the project
