@@ -1,6 +1,6 @@
 # BaseAI – Selected Members (Signatures & Examples)
 
-This page documents the requested **fields, properties, events, and methods** from `BaseAI` with short descriptions and practical examples you can paste into your GitHub Wiki.
+The base AI class is the class that all AI inherits from. If you AI doesn't inherit from the BaseAI class it won't spawn in the game.
 
 ---
 
