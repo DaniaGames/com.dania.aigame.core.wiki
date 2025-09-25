@@ -1,1 +1,12 @@
-Welcome to the com.dania.aigame.core wiki!
+- [[01. Getting started|Getting started]]
+- [[02. Gameplay rules|Gameplay rules]]
+- [[03. Agent|Agent]]
+- [[04. Detectable|Detectable]]
+- [[05. BaseAI|BaseAI]]
+- [[06. Controlpoint|Controlpoint]]
+- [[07. Capture the flag|Capture the flag]]
+- [[08. PerceivedAgent|PerceivedAgent]]
+- [[09. PeceivedFlag|PeceivedFlag]]
+- [[10. PercievedPowerUp|PercievedPowerUp]]
+- [[11. Creating your own AI|Creating your own AI]]
+- [[12. Testing your AI|Testing your AI]]
