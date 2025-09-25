@@ -96,6 +96,24 @@ This works even during **overtime**—meaning a team can win in overtime by capt
 - If the carrier is knocked out, the flag **drops on the ground**.
 
 ---
+## Power-Ups & Buffs ⚡
+
+🎲 Power-Ups randomly spawn around the map 🗺️. If an agent consumes one, there’s a 50/50 chance of getting a buff 🟢 or debuff 🔴.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/88d3cf98-86db-45fe-b5b0-f34159af8a5f" />
+
+### Buff 🟢💨
+
+- 100% movement speed for 12s ⏱️.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/113dda63-d684-473a-af92-0614803c820c" />
+
+### Debuff 🔴🐌
+
+− 50% movement speed for 12s ⏱️.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e565ecaa-ede9-4156-b598-599c0a73a64e" />
+---
 
 ## Combat 🎯
 
