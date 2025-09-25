@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Getting started](01. Getting started)]
+- [[Getting started]](01. Getting started)
 - [[Gameplay rules]]
 - [[Agent]]
 - [[Detectable]]
