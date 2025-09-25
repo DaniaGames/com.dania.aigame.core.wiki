@@ -1,9 +1,14 @@
-- [Home](Home)
-- Getting started
-  - [Install](Basics/Install)
-  - [Configuration](Basics/Config)
-- Usage
-  - [CLI](Usage/CLI)
-  - [API](Usage/API)
-- Reference
-  - [FAQ](Reference/FAQ)
+- [[Home]]
+- [[01. Getting started]]
+- [[02. Gameplay rules]]
+- [[03. Agent]]
+- [[03. Detectable]]
+- [[04. BaseAI]]
+- [[04. Controlpoint]]
+- [[05. Capture the flag]]
+- [[06. PerceivedAgent]]
+- [[07. PeceivedFlag]]
+- [[08. PercievedPowerUp]]
+- [[10. Creating your own AI]]
+- [[Example AI]]
+- [[Testing your AI]]
