@@ -1,0 +1,9 @@
+- [Home](Home)
+- Getting started
+  - [Install](Basics/Install)
+  - [Configuration](Basics/Config)
+- Usage
+  - [CLI](Usage/CLI)
+  - [API](Usage/API)
+- Reference
+  - [FAQ](Reference/FAQ)
