@@ -1645,7 +1645,7 @@ protected override void ExecuteAI()
 Attempts to consume a power-up by its ID.
 
 ```csharp
-public bool TryConsumePowerup(int id);
+protected bool TryConsumePowerup(int id);
 ```
 
 ### Usage Example
