@@ -1,5 +1,3 @@
-# BaseAI
-
 This page documents the requested **fields, properties, events, and methods** from `BaseAI`. The page also contains examples of how to use the various fields and methods.
 
 ## Stats
