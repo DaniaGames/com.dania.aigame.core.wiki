@@ -1,5 +1,3 @@
-# Detectable
-
 This page documents the **Detectable** component and related enums that form the foundation of the AI detection and identification system. Every game object that can be perceived by AI agents (including your AI agents themselves) has a Detectable component that provides team identification and categorization information.
 
 ## Overview
