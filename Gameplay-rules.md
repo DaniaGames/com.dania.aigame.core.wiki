@@ -41,7 +41,7 @@ The game is played between **two teams**:
 
 ### Resource Gain
 - Full control = Steady resource increase.
-- **180 seconds of full control** = **100% resources** (game won).
+- **120 seconds of full control** = **100% resources** (game won).
 
 ### Overtime
 - Triggered if the non-controlling team is on the point during the **final 5 seconds** of capture progress.
