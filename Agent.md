@@ -1,5 +1,3 @@
-# Agent
-
 This page documents the **Agent** base class that all game characters inherit from, including the **BaseAI** class that student AI implementations extend. Understanding Agent helps students grasp the foundation of their AI agents and the core functionality available to them.
 
 ## Overview
