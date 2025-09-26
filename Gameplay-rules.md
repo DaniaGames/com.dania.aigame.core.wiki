@@ -130,18 +130,52 @@ This works even during **overtime**—meaning a team can win in overtime by capt
 <img src="https://github.com/user-attachments/assets/eaa64613-c953-4c6c-a20f-e35f74c0f5c1" width="500" alt="Overtime" />
 
 ---
+## Match Timer & Sudden Death ⏱️💀
 
+### Match Time Limit
+- Each match has a **5-minute time limit** (customizable in settings).
+- A countdown timer shows the remaining time.
+- When time expires, the game doesn't end immediately—instead, **tiebreaker rules** determine the winner.
 
+### Tiebreaker System (When Time Expires)
+If no team has won by the time limit, the winner is determined by this **priority order**:
+
+1. **🏆 Control Point Progress** (1st Priority)
+   - The team with the **higher capture percentage** wins.
+   - Example: Red 60%, Blue 40% → **Red Wins**.
+
+2. **🚩 Flag Captures** (2nd Priority)
+   - If capture percentages are equal, the team with **more flag captures** wins.
+   - Example: Both teams 50%, but Red captured 3 flags vs Blue's 1 → **Red Wins**.
+
+3. **💥 Knockouts** (3rd Priority)
+   - If flag captures are also equal, the team with **more enemy knockouts** wins.
+   - Example: Everything tied, but Red knocked out 8 enemies vs Blue's 5 → **Red Wins**.
+
+4. **⚔️ SUDDEN DEATH** (Final Resort)
+   - If **everything is perfectly tied**, the match enters **Sudden Death Mode**.
+   - A blinking red **"SUDDEN DEATH!"** indicator appears.
+   - **The next knockout immediately wins the game** for that team.
+
+### Sudden Death Rules
+- **No time limit** during sudden death—it continues until someone is knocked out.
+- **All other victory conditions are disabled** (control point progress, flag captures don't matter).
+- **First team to score a knockout wins instantly**.
+- The match becomes purely about combat and survival.
+---
 
 ## Quick Facts 📜
 
-- **Win Condition:** Reach **100% resources** first.
+- **Win Condition:** Reach **100% resources** first, OR win via sudden death.
 - **Resource Gain:**
   - Control point: Gradual gain.
   - Flag capture: Instant +10%.
 - **Key Timers:**
+  - 5min → Match time limit (customizable).
   - 30s → Control point unlock + flags spawn.
   - 5s → Time to pick up or return a flag.
-  - 180s → Full control point hold = victory.
+  - 120s → Full control point hold = victory.
   - 10s → Respawn delay.
   - 5s → Overtime duration.
+- **Tiebreaker Priority:** Control % → Flag captures → Knockouts → Sudden death.
+- **Sudden Death:** Next knockout wins instantly.
