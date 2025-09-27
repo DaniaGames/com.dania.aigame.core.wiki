@@ -13,4 +13,5 @@
 - [[13. PercievedPowerUp|PercievedPowerUp]]
 - [[14. GameManager|GameManager]]
 - [[15. Creating your own AI|Creating your own AI]]
+- [[16. Spectating and testing|Spectating and testing]]
 
