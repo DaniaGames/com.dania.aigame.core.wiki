@@ -24,7 +24,7 @@ When a match starts, you spawn as a **spectator**. This mode is ideal for **test
   *Useful for testing how your AI reacts to dropped flags.*
 
 ### Settings & Keybinds ⚙️
-- You can **tweak gameplay settings before the match** — see **Gameplay Settings**.
+- You can **tweak gameplay settings before the match** — see [GamePlay Settings](https://github.com/DaniaGames/com.dania.aigame.core/wiki/Gameplay-settings).
 - For the full list of controls, see **Keybinds**.
 
 ---
