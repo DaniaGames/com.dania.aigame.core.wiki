@@ -1,5 +1,3 @@
-## Gameplay Settings
-
 You can adjust gameplay settings **before a match begins**.  
 
 **Tournament defaults** are:
