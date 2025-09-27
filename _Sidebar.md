@@ -11,5 +11,6 @@
 - [[11. PerceivedAgent|PerceivedAgent]]
 - [[12. PeceivedFlag|PeceivedFlag]]
 - [[13. PercievedPowerUp|PercievedPowerUp]]
-- [[14. Creating your own AI|Creating your own AI]]
+- [[14. GameManager|GameManager]]
+- [[15. Creating your own AI|Creating your own AI]]
 
