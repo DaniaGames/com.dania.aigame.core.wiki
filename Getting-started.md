@@ -16,5 +16,5 @@ There are two packages made by KERA. AI Game - Examples AI, and AI Game Core. If
 # AI Game Core
 This package contains the core gameplay and the rules of the game. In case a bug is reported this is the package you will need to update to apply the patch.
 
-#AI Game Examples
+# AI Game Examples
 This package contains AI examples from the lessons. Each AI is indexed by number. 01 is day 1 and so forth.
