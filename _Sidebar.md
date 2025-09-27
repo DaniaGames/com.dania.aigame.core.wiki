@@ -1,5 +1,6 @@
 - [[01. Getting started|Getting started]]
 - [[02. Gameplay rules|Gameplay rules]]
+- [[02. Gameplay Settings|Gameplay settings]]
 - [[03. Keybinds|Keybinds]]
 - [[04. Agent|Agent]]
 - [[05. Detectable|Detectable]]
