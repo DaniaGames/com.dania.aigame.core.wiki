@@ -133,6 +133,7 @@ This works even during **overtime**—meaning a team can win in overtime by capt
 
 ### Respawning
 - An agent respawns 10 seconds after it has been knoced out
+<img src="https://github.com/user-attachments/assets/6ec27bb7-5ebe-433d-ac3f-a23284f84e15" width="500" alt="Overtime" />
 
 ---
 ## Match Timer & Sudden Death ⏱️💀
