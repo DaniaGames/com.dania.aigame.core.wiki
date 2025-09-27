@@ -91,8 +91,10 @@ This works even during **overtime**—meaning a team can win in overtime by capt
 
 <img src="https://github.com/user-attachments/assets/37a08f6b-63ea-4ed3-bdff-465bc2c3d513" width="500" alt="Overtime" />
 
-
-### Dropping the Flag
+### Flag visibility
+- The flag is only visible by sight as long as it is at a friendly zone.
+- If the flag is picked up it will be visible to all agents untill it has been returned to a friendly base by being captured or returned.
+- Agents always know the position of their own flag.
 - If the carrier is knocked out, the flag **drops on the ground**.
 
 ---
