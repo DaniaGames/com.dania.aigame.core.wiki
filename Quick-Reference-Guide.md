@@ -1,3 +1,5 @@
+# AI Game - Complete Quick Reference Guide
+
 This is the definitive reference for all public APIs, methods, properties, events, and enums that students can use in their AI implementations.
 
 ---
@@ -11,6 +13,11 @@ This is the definitive reference for all public APIs, methods, properties, event
 protected override void ConfigureStats()     // Allocate your 20 stat points
 protected override void StartAI()           // Initialize and subscribe to events
 protected override void ExecuteAI()         // Main AI logic (called every 0.5s)
+```
+
+### Optional Methods (Can Override)
+```csharp
+protected override string SetName()         // Set custom AI name (default: random name)
 ```
 
 ### Core Properties
@@ -353,47 +360,85 @@ public class Detectable
 
 ## 📋 Common AI Patterns
 
-### Basic Combat AI
+### Basic AI Template
 ```csharp
-protected override void ExecuteAI()
+public class MyAI : BaseAI
 {
-    if (!IsAlive) return;
-
-    // Priority 1: Combat
-    if (HasTarget && TryGetTarget(out var target))
+    protected override void ConfigureStats()
     {
-        float distance = Vector3.Distance(transform.position, target.Position);
-
-        if (distance <= ProjectileRange)
-        {
-            StopMoving();
-            ThrowBallAt(target);
-        }
-        else
-        {
-            MoveTo(target.Position);
-        }
-        return;
+        // Allocate exactly 20 points
+        AllocateStat(StatType.Speed, 5);
+        AllocateStat(StatType.VisionRange, 8);
+        AllocateStat(StatType.ProjectileRange, 4);
+        AllocateStat(StatType.ReloadSpeed, 3);
     }
 
-    // Priority 2: Find enemies
-    RefreshOrAcquireTarget();
-    if (HasTarget) return;
-
-    // Priority 3: Collect power-ups
-    var powerUps = GetVisiblePowerUpsSnapshot();
-    if (powerUps.Count > 0 && GetActiveBuffs().Count == 0)
+    protected override string SetName()
     {
-        MoveTo(powerUps[0].Position);
-        if (Vector3.Distance(transform.position, powerUps[0].Position) < 2f)
-        {
-            TryConsumePowerup(powerUps[0].Id);
-        }
-        return;
+        return "MyAwesome_AI"; // Custom name
     }
 
-    // Priority 4: Patrol
-    Patrol();
+    protected override void StartAI()
+    {
+        // Subscribe to events
+        EnemyEnterVision += OnEnemySpotted;
+        BallDetected += OnIncomingBall;
+    }
+
+    protected override void ExecuteAI()
+    {
+        if (!IsAlive) return;
+
+        // Priority 1: Combat
+        if (HasTarget && TryGetTarget(out var target))
+        {
+            float distance = Vector3.Distance(transform.position, target.Position);
+
+            if (distance <= ProjectileRange)
+            {
+                StopMoving();
+                ThrowBallAt(target);
+            }
+            else
+            {
+                MoveTo(target.Position);
+            }
+            return;
+        }
+
+        // Priority 2: Find enemies
+        RefreshOrAcquireTarget();
+        if (HasTarget) return;
+
+        // Priority 3: Collect power-ups
+        var powerUps = GetVisiblePowerUpsSnapshot();
+        if (powerUps.Count > 0 && GetActiveBuffs().Count == 0)
+        {
+            MoveTo(powerUps[0].Position);
+            if (Vector3.Distance(transform.position, powerUps[0].Position) < 2f)
+            {
+                TryConsumePowerup(powerUps[0].Id);
+            }
+            return;
+        }
+
+        // Priority 4: Patrol
+        Patrol();
+    }
+
+    private void OnEnemySpotted()
+    {
+        RefreshOrAcquireTarget();
+    }
+
+    private void OnIncomingBall(Ball ball)
+    {
+        if (CanDodge())
+        {
+            Vector3 dodgeDir = Vector3.Cross((ball.transform.position - transform.position).normalized, Vector3.up);
+            StartDodge(dodgeDir);
+        }
+    }
 }
 ```
 
