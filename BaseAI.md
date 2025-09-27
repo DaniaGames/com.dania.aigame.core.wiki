@@ -1,3 +1,5 @@
+# BaseAI
+
 This page documents the requested **fields, properties, events, and methods** from `BaseAI`. The page also contains examples of how to use the various fields and methods.
 
 ## Stats
@@ -808,6 +810,45 @@ protected void UpdateStateTransitions()
         currentState = AIState.FlagCapture;
     }
     // Add more transition logic...
+}
+```
+
+## SetName
+Sets the name for your AI agent. This method is called automatically during initialization, but you can override it to provide a custom name.
+
+```csharp
+protected virtual string SetName()
+```
+
+### Usage Example
+```csharp
+protected override string SetName()
+{
+    return "MyAwesomeAI";
+}
+```
+**Name Display**: The name returned by this method will be used as your AI's display name in the game interface and debug messages.
+
+**Default Behavior**: If not overridden, the method picks a random name from a predefined list.
+
+**Best Practices:**
+- Return a descriptive name that helps identify your AI strategy
+- Keep names reasonably short for UI display
+- You can use dynamic names based on your AI configuration
+
+### Dynamic Naming Example
+```csharp
+protected override string SetName()
+{
+    // Create name based on stat allocation
+    if (VisionRange > 8)
+        return "Scout_AI";
+    else if (ProjectileRange > 8)
+        return "Sniper_AI";
+    else if (Speed > 8)
+        return "Runner_AI";
+    else
+        return "Balanced_AI";
 }
 ```
 
@@ -1643,7 +1684,7 @@ protected override void ExecuteAI()
 Attempts to consume a power-up by its ID.
 
 ```csharp
-protected bool TryConsumePowerup(int id);
+public bool TryConsumePowerup(int id);
 ```
 
 ### Usage Example
