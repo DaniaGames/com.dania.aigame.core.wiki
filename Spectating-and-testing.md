@@ -1,22 +1,46 @@
-When the game starts, you spawn in as a spectator. Here you have different options to thest your AI.
+## Spectator & AI Testing Overview 🎮
 
-By default you are in free fly mode, press Z to go into Follow cam mode and C to go back to free fly mode.
+When a match starts, you spawn as a **spectator**. This mode is ideal for **testing and observing your AI** 🧪.
 
-Follow cam mode. When in follow cam mode you can press Q and E to cycle throuh the agents.
+### Camera Modes 🧭
+- **Free-Fly** (default)
+- **Follow Cam**: Press **Z** to enter, **C** to return to Free-Fly.  
+  While in Follow Cam, press **Q/E** to **cycle through agents**.
 
-You and tweak the different game settings before the game starts: see section game settings
+### Flight Controls ✈️
+- **Toggle flight**: Double-tap **Space**
+- **Ascend**: **Space**
+- **Descend**: **Left Ctrl**
+- **Speed up (while flying)**: **Shift**
 
-You can spawn in as a player on the same team or opposite team as your AI to test functionality
+### Player & Agent Testing 🤖
+- **Spawn as a player** on the **same** or **opposite** team as your AI to test interactions.
+- **Sprinting (on foot)**: **Hold Shift** 🏃‍♂️
+- **Spawn a dummy agent** to probe behavior:
+  - **I** → Rabbit 🐇 (friendly)
+  - **P** → Fox 🦊 (enemy)
+- **Throw a ball**: **Mouse 1**
+- **Knock yourself out** (when spawned as a player): **P**  
+  *Useful for testing how your AI reacts to dropped flags.*
 
-You can spawn a dummy agent press "I" for Rabbit and  "P" for Fox, to see how your AI react if it sees a friendly or enemy Agent in different situations. See the keybind section for alle keybinds
+### Settings & Keybinds ⚙️
+- You can **tweak gameplay settings before the match** — see **Gameplay Settings**.
+- For the full list of controls, see **Keybinds**.
 
-You can double tab space to toggle flight.
+---
 
-Mouse 1 is used to throwing a ball
-
-If you are spawned in as a player you can press P to knock your self out. This could be used for testing how your AI reacts if the flag is dropped.
-
-
-
-
-
+### Quick Key Reference ⌨️
+| Action                          | Key(s)        | Notes                                           |
+|---------------------------------|---------------|-------------------------------------------------|
+| Enter Follow Cam                | **Z**         |                                                 |
+| Return to Free-Fly              | **C**         |                                                 |
+| Cycle Agents (Follow Cam)       | **Q / E**     |                                                 |
+| Toggle Flight                   | **Space**×2   | Double-tap                                     |
+| Ascend (while flying)           | **Space**     |                                                 |
+| Descend (while flying)          | **Left Ctrl** |                                                 |
+| Fly Faster (while flying)       | **Shift**     |                                                 |
+| **Sprint (on foot)**            | **Shift**     | **Hold** to sprint 🏃‍♀️                         |
+| Spawn Dummy: Rabbit (ally)      | **I**         | 🐇                                              |
+| Spawn Dummy: Fox (enemy)        | **P**         | 🦊                                              |
+| Throw Ball                      | **Mouse 1**   |                                                 |
+| Knock Yourself Out (player)     | **P**         | Only when **spawned as a player**               |
