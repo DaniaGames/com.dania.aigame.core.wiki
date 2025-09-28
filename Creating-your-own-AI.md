@@ -60,12 +60,11 @@ When you create an AI you have to give it some stats, if you forget to set the s
 | `ReloadSpeed`    | Increases the agent's reload speed | The time between throws is reduced, 1 point = 0.1 sec reduction |
 | `DodgeCooldown`  | Reduce the agent's dodge cooldown | Lowers the cooldown by 1 second for each point, capped at 5 second (5 points) |
 
-We are going to be making a pacifist agent, that doesn't attack anything. It only walks randomly around and eats powerups. Therefore we will only be spending our statpoints on visionrange and speed. We need to call AllocateStat to give the agent some statpoints. This is done inside ConfigureStats. It is not possible to allocate too many statpoints, the system in BaseAI will not allow it. The whole allocation will fail and you will end up with a weak agent if you try to allocate too many points.
+We are going to be making a pacifist agent, that doesn't attack anything. It only walks randomly around. Therefore we will only be spending our statpoints on speed. We need to call AllocateStat to give the agent some statpoints. This is done inside ConfigureStats. It is not possible to allocate too many statpoints, the system in BaseAI will not allow it. The whole allocation will fail and you will end up with a weak agent if you try to allocate too many points.
 ```csharp 
 protected override void ConfigureStats()
 {
-    AllocateStat(StatType.Speed, 15);
-    AllocateStat(StatType.VisionRange, 5);
+    AllocateStat(StatType.Speed, 20);
 }
 
 ```
@@ -223,3 +222,6 @@ In this case we are just returning a single AI type, but there is nothing stoppi
   }
 
 ```
+If you run the game now, you shoud be able to see the Pacifist ai on the list of AI's in the drop down. Select it and spawn 1 ai on both teams to test it. Start the game and observe the ai running randomly around.
+
+<img width="490" alt="image" src="https://github.com/user-attachments/assets/be30d5b3-9986-4e32-ad64-ff89b0a717b5" />
